@@ -1,0 +1,26 @@
+{
+  "name": "file-ingestor-localstack",
+  "version": "1.0.0",
+  "description": "File Ingestor local com LocalStack - S3, Lambda, DynamoDB, API Gateway",
+  "main": "index.js",
+  "scripts": {
+    "deploy": "node scripts/deploy.js",
+    "teardown": "node scripts/teardown.js",
+    "test": "node scripts/test-flow.js",
+    "start": "docker-compose up -d",
+    "stop": "docker-compose down",
+    "health": "node scripts/health-check.js",
+    "quick-start": "node scripts/quick-start.js",
+    "package": "node scripts/package-lambdas.js"
+  },
+  "dependencies": {
+    "aws-sdk": "^2.1490.0",
+    "crypto": "^1.0.1"
+  },
+  "devDependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "keywords": ["localstack", "aws", "s3", "lambda", "dynamodb", "api-gateway"],
+  "author": "File Ingestor Project",
+  "license": "MIT"
+}
